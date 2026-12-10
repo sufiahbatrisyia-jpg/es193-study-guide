@@ -1,0 +1,17 @@
+{
+  "name": "ES193 Mathematics Study Guide",
+  "short_name": "ES193",
+  "description": "ES193 Engineering Mathematics study guide: notes, bubble maps, tutorials, past papers, cheat sheet, MCQs, flashcards, mocks and sticky notes. Works offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#ff385c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
